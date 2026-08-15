@@ -1,0 +1,157 @@
+/* --- Core Baseline & Minimal Variables --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #1c1c1c;
+    background-color: #faf9f6; /* Soft gallery white */
+    line-height: 1.5;
+}
+
+/* --- Navigation Bar --- */
+.art-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background-color: #faf9f6;
+}
+.studio-logo {
+    font-weight: 300;
+    letter-spacing: 4px;
+    font-size: 20px;
+}
+.studio-logo span { font-weight: 700; }
+.menu-links {
+    display: flex;
+    list-style: none;
+}
+.menu-links li a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+.menu-links li a:hover { color: #000; }
+.cart-icon { cursor: pointer; font-size: 16px; }
+#cart-count { margin-left: 5px; font-weight: bold; }
+
+/* --- Elegant Hero Area --- */
+.studio-hero {
+    height: 45vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+.hero-text h2 {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.hero-text p {
+    color: #666;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+.explore-btn {
+    text-decoration: none;
+    color: #fff;
+    background-color: #111;
+    padding: 12px 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+/* --- Grid Presentation --- */
+.art-showcase { padding: 60px 6%; }
+.section-title { text-align: center; margin-bottom: 50px; }
+.section-title h2 { font-weight: 400; letter-spacing: 1px; }
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+.art-card { text-align: left; cursor: pointer; }
+.img-container {
+    position: relative;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    margin-bottom: 15px;
+}
+.img-container img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.art-card:hover .img-container img {
+    transform: scale(1.03);
+}
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.05);
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+.art-card:hover .overlay { opacity: 1; }
+.quick-view {
+    background: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+.art-card h3 { font-size: 16px; font-weight: 500; margin-bottom: 4px; }
+.art-meta { font-size: 13px; color: #777; margin-bottom: 6px; }
+.price { font-size: 14px; font-weight: bold; }
+.status-tag {
+    font-size: 11px; background: #e2e8f0; padding: 2px 6px; margin-left: 5px; border-radius: 3px;
+}
+
+/* --- Pop-up Art Window (Modal) --- */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 2000;
+    align-items: center; justify-content: center;
+}
+.modal-content {
+    background: #fff; padding: 40px; width: 90%; max-width: 450px;
+    position: relative; text-align: center;
+}
+.close-modal {
+    position: absolute; top: 15px; right: 20px; font-size: 24px; cursor: pointer;
+}
+.modal-body select {
+    width: 100%; padding: 10px; margin: 15px 0; border: 1px solid #ccc;
+}
+#addToBagBtn {
+    background: #111; color: #fff; border: none; width: 100%; padding: 12px; cursor: pointer;
+}
+
+/* --- Minimalist Newsletter Form --- */
+.newsletter {
+    background-color: #f3f2ee; text-align: center; padding: 60px 20px; margin-top: 4px;
+}
+.newsletter h3 { font-weight: 400; margin-bottom: 10px; }
+.newsletter p { color: #666; font-size: 14px; margin-bottom: 20px; }
+.input-group { max-width: 400px; margin: 0 auto; display: flex; }
+.input-group input { flex: 1; padding: 12px; border: 1px solid #ccc; border-right: none; }
+.input-group button { background: #111; color: white; border: none; padding: 0 20px; cursor: pointer; }

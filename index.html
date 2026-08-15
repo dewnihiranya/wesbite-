@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dewni creates</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Minimal Navigation -->
+    <nav class="art-nav">
+        <div class="studio-logo">art<span>blue</span></div>
+        <ul class="menu-links">
+            <li><a href="#gallery">Originals</a></li>
+            <li><a href="#prints">Prints</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#commissions">Commissions</a></li>
+        </ul>
+        <div class="cart-icon">
+            <i class="fa-solid fa-bag-shopping"></i><span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Visual Art Hero Area -->
+    <header class="studio-hero">
+        <div class="hero-text">
+            <h2>Welcome</h2>
+            <p>creating something unique.</p>
+            <a href="#gallery" class="explore-btn">Shop Paintings</a>
+        </div>
+    </header>
+
+    <!-- Interactive Art Collection Grid -->
+    <main id="gallery" class="art-showcase">
+        <div class="section-title">
+            <h2>Available Collections</h2>
+            <p>Click an artwork to view sizing and availability</p>
+        </div>
+
+        <div class="art-grid">
+            <!-- Art Card 1 -->
+            <div class="art-card" data-id="1" data-name="Dreamscapes in Bloom" data-price="45.00">
+                <div class="img-container">
+                    <img src="https://unsplash.com" alt="Floral Art">
+                    <div class="overlay"><button class="quick-view">Quick View</button></div>
+                </div>
+                <h3>Dreamscapes in Bloom</h3>
+                <p class="art-meta">Fine Art Giclée Print</p>
+                <p class="price">£12.00 – £45.00</p>
+            </div>
+
+            <!-- Art Card 2 -->
+            <div class="art-card" data-id="2" data-name="Solstice Horizon" data-price="320.00">
+                <div class="img-container">
+                    <img src="https://unsplash.com" alt="Abstract Art">
+                    <div class="overlay"><button class="quick-view">Quick View</button></div>
+                </div>
+                <h3>Solstice Horizon</h3>
+                <p class="art-meta">Original Mixed Media on Canvas</p>
+                <p class="price">£320.00 <span class="status-tag">Original</span></p>
+            </div>
+
+            <!-- Art Card 3 -->
+            <div class="art-card" data-id="3" data-name="Everbloom Studies" data-price="15.00">
+                <div class="img-container">
+                    <img src="https://unsplash.com" alt="Textured Art">
+                    <div class="overlay"><button class="quick-view">Quick View</button></div>
+                </div>
+                <h3>Everbloom Studies</h3>
+                <p class="art-meta">Signed Postcard Print</p>
+                <p class="price">£15.00</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Art Product Modal (Pop-up Window) -->
+    <div id="artModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h2 id="modalTitle">Artwork Title</h2>
+                <p id="modalPrice">£0.00</p>
+                <label for="sizeSelect">Select Dimensions:</label>
+                <select id="sizeSelect">
+                    <option>5x7" Postcard</option>
+                    <option>A4 Studio Print</option>
+                    <option>A3 Limited Edition Giclée</option>
+                </select>
+                <button id="addToBagBtn">Add to Shopping Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Hook -->
+    <section class="newsletter">
+        <h3>Join the Print Club</h3>
+        <p>Subscribe to get exclusive access to monthly studio sales and original drops.</p>
+        <div class="input-group">
+            <input type="email" placeholder="Your email address">
+            <button>Subscribe</button>
+        </div>
+    </section>
+
+</body>
+</html>
